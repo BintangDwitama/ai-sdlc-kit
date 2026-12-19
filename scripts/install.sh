@@ -18,7 +18,10 @@ echo "Adding the ai-sdlc marketplace from $REPO ..."
 claude plugin marketplace add "$REPO"
 echo "Installing ai-sdlc (also installs superpowers, Karpathy guidelines, diagram-design) ..."
 claude plugin install ai-sdlc@ai-sdlc
-[ "$WITH_UI" = 1 ] && claude plugin install taste-skill@ai-sdlc
+if [ "$WITH_UI" = 1 ]; then
+  claude plugin install impeccable@ai-sdlc
+  claude plugin install frontend-design@claude-plugins-official
+fi
 
 NEED_OPENSPEC=0
 if ! command -v openspec >/dev/null; then NEED_OPENSPEC=1

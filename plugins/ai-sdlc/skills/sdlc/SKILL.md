@@ -31,7 +31,8 @@ what is out of scope. Ask before assuming; ask one question at a time.
 Decide only what the change turns on: interfaces, data model, boundaries.
 - New API or data model: record the decision and the rejected option in `design.md`.
 - Flow crossing three or more components: add a diagram with `diagram-design`.
-- UI work: get art direction from `taste-skill` before writing components.
+- UI work: set the visual direction with `frontend-design` before writing
+  components (install: `claude plugin install frontend-design@claude-plugins-official`).
 - Output: an updated `design.md`.
 
 ## 4. Plan
@@ -46,6 +47,7 @@ Decide only what the change turns on: interfaces, data model, boundaries.
 - Independent tasks may run in parallel with `superpowers:subagent-driven-development`.
 - Run `/openspec-apply-change` so `tasks.md` is ticked as tasks finish.
 - Stuck on a failure: `superpowers:systematic-debugging`. Don't guess.
+- UI that works but looks plain or off: `/impeccable polish` on that screen.
 - Output: commits on a branch, tests green.
 
 ## 6. Verify
@@ -53,6 +55,8 @@ Decide only what the change turns on: interfaces, data model, boundaries.
   commands and paste their real output. No "should pass".
 - Code touching auth, user input, sessions, file uploads, secrets or third-party
   calls: run `ai-sdlc:security-and-hardening`.
+- Code changing UI: run `/impeccable audit` on the changed screens and include
+  its findings, fixed or explained, in the evidence.
 - Output: evidence that every check passed.
 
 ## 7. Review — GATE

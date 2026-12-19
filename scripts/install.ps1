@@ -4,7 +4,7 @@
 # OpenSpec CLI. Run it once per machine; then run /ai-sdlc:sdlc-setup per project.
 param(
   [string]$Repo = "BintangDwitama/ai-sdlc-kit",
-  [switch]$WithUI,        # also install taste-skill (large download)
+  [switch]$WithUI,        # also install the UI plugins: impeccable and frontend-design
   [switch]$SkipOpenSpec   # don't install the OpenSpec CLI
 )
 $ErrorActionPreference = "Stop"
@@ -17,7 +17,10 @@ Write-Host "Adding the ai-sdlc marketplace from $Repo ..."
 claude plugin marketplace add $Repo
 Write-Host "Installing ai-sdlc (also installs superpowers, Karpathy guidelines, diagram-design) ..."
 claude plugin install ai-sdlc@ai-sdlc
-if ($WithUI) { claude plugin install taste-skill@ai-sdlc }
+if ($WithUI) {
+  claude plugin install impeccable@ai-sdlc
+  claude plugin install frontend-design@claude-plugins-official
+}
 
 $needOpenSpec = -not (Test-Cmd openspec)
 if (-not $needOpenSpec) {

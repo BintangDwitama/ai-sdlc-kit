@@ -37,7 +37,7 @@ curl -fsSL https://raw.githubusercontent.com/BintangDwitama/ai-sdlc-kit/main/scr
 ```
 
 Installing `ai-sdlc` also installs its dependencies: superpowers, the Karpathy guidelines and diagram-design.
-Add `-WithUI` / `--with-ui` to the script for taste-skill (front-end art direction).
+Add `-WithUI` / `--with-ui` to the script for the UI plugins: impeccable (polish and audit) and Anthropic's frontend-design (visual direction).
 
 ## Set up a project (1 minute)
 
@@ -77,7 +77,8 @@ One-line fixes skip the loop entirely.
 | `superpowers` | with ai-sdlc | Engineering skills used by stages 1 and 4–8 |
 | `andrej-karpathy-skills` | with ai-sdlc | Always-on simplicity rules |
 | `diagram-design` | with ai-sdlc | Diagrams for design docs |
-| `taste-skill` | optional | UI art direction |
+| `impeccable` | optional | UI polish in Build, `/impeccable audit` in Verify. Skill only; no per-edit hook |
+| `frontend-design` (Anthropic, official marketplace) | optional | UI visual direction in Design |
 | `super-board` | optional | Autopilot: a GitHub Project board drains through build, QA, review and merge. It merges on its own; read its README first. |
 
 Upstream plugins install from their own repositories, so you always get their authors' current versions.

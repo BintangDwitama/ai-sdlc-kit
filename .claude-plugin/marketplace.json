@@ -30,9 +30,9 @@
       "category": "design"
     },
     {
-      "name": "taste-skill",
-      "source": { "source": "github", "repo": "Leonxlnx/taste-skill" },
-      "description": "Optional, for front-end work: art direction and a browser check against generic AI-looking pages. By Leonxlnx (MIT). Large download.",
+      "name": "impeccable",
+      "source": { "source": "github", "repo": "pbakaus/impeccable" },
+      "description": "Optional, for front-end work: polish, critique and audit commands plus a detector for generic AI-looking UI. Used in the Build and Verify stages. By Paul Bakaus (Apache-2.0). The plugin installs the skill only, without impeccable's per-edit hook.",
       "category": "design"
     },
     {

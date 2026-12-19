@@ -1,6 +1,6 @@
 {
   "name": "ai-sdlc",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "An end-to-end AI-native development loop: OpenSpec specs, superpowers engineering, and three human approval gates.",
   "author": { "name": "ai-sdlc-kit contributors" },
   "license": "MIT",
