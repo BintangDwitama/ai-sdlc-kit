@@ -1,0 +1,9 @@
+{
+  "name": "ai-sdlc",
+  "version": "0.1.0",
+  "description": "An end-to-end AI-native development loop: OpenSpec specs, superpowers engineering, and three human approval gates.",
+  "author": { "name": "ai-sdlc-kit contributors" },
+  "license": "MIT",
+  "keywords": ["sdlc", "workflow", "openspec", "spec-driven", "tdd"],
+  "dependencies": ["superpowers", "andrej-karpathy-skills", "diagram-design"]
+}

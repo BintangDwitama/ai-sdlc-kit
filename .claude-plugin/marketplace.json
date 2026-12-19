@@ -1,0 +1,45 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-sdlc",
+  "description": "An end-to-end AI-native development loop for Claude Code: OpenSpec specs, superpowers engineering, and human approval gates.",
+  "owner": { "name": "ai-sdlc-kit contributors" },
+  "plugins": [
+    {
+      "name": "ai-sdlc",
+      "source": "./plugins/ai-sdlc",
+      "description": "The nine-stage loop (discover, specify, design, plan, build, verify, review, ship, close), a project setup command, and a security pass. Installs superpowers, the Karpathy guidelines and diagram-design with it.",
+      "category": "development",
+      "dependencies": ["superpowers", "andrej-karpathy-skills", "diagram-design"]
+    },
+    {
+      "name": "superpowers",
+      "source": { "source": "github", "repo": "obra/superpowers" },
+      "description": "Brainstorming, planning, worktrees, TDD, debugging, verification and code review skills. By Jesse Vincent (MIT).",
+      "category": "development"
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "source": { "source": "github", "repo": "forrestchang/andrej-karpathy-skills" },
+      "description": "Always-on coding guidelines: think first, keep it simple, make surgical changes. By forrestchang.",
+      "category": "development"
+    },
+    {
+      "name": "diagram-design",
+      "source": { "source": "github", "repo": "cathrynlavery/diagram-design" },
+      "description": "Editorial HTML and SVG diagrams for design docs. By Cathryn Lavery (MIT).",
+      "category": "design"
+    },
+    {
+      "name": "taste-skill",
+      "source": { "source": "github", "repo": "Leonxlnx/taste-skill" },
+      "description": "Optional, for front-end work: art direction and a browser check against generic AI-looking pages. By Leonxlnx (MIT). Large download.",
+      "category": "design"
+    },
+    {
+      "name": "super-board",
+      "source": { "source": "github", "repo": "EricTechPro/super-board" },
+      "description": "Optional autopilot: drains a GitHub Project board through build, QA, review and merge. By Eric Tech (MIT). Merges on its own; read its README first.",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "ai-sdlc": {
+      "source": { "source": "github", "repo": "OWNER/REPO" }
+    }
+  },
+  "enabledPlugins": {
+    "ai-sdlc@ai-sdlc": true,
+    "superpowers@ai-sdlc": true,
+    "andrej-karpathy-skills@ai-sdlc": true,
+    "diagram-design@ai-sdlc": true
+  }
+}
