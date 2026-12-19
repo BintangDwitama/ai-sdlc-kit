@@ -20,8 +20,14 @@ echo "Installing ai-sdlc (also installs superpowers, Karpathy guidelines, diagra
 claude plugin install ai-sdlc@ai-sdlc
 [ "$WITH_UI" = 1 ] && claude plugin install taste-skill@ai-sdlc
 
-if [ "$SKIP_OPENSPEC" = 0 ] && ! command -v openspec >/dev/null; then
-  echo "Installing the OpenSpec CLI ..."
+NEED_OPENSPEC=0
+if ! command -v openspec >/dev/null; then NEED_OPENSPEC=1
+else
+  V=$(openspec --version | sed 's/[^0-9.].*//')
+  if [ "${V%%.*}" -lt 2 ]; then NEED_OPENSPEC=1; echo "OpenSpec $V found; the kit needs 2.x."; fi
+fi
+if [ "$SKIP_OPENSPEC" = 0 ] && [ "$NEED_OPENSPEC" = 1 ]; then
+  echo "Installing the OpenSpec CLI (latest) ..."
   npm install -g @fission-ai/openspec@latest
   openspec config set telemetry.enabled false
   echo "OpenSpec usage stats turned off (openspec config set telemetry.enabled true to turn back on)."

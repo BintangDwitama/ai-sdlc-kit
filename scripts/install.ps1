@@ -19,8 +19,13 @@ Write-Host "Installing ai-sdlc (also installs superpowers, Karpathy guidelines, 
 claude plugin install ai-sdlc@ai-sdlc
 if ($WithUI) { claude plugin install taste-skill@ai-sdlc }
 
-if (-not $SkipOpenSpec -and -not (Test-Cmd openspec)) {
-  Write-Host "Installing the OpenSpec CLI ..."
+$needOpenSpec = -not (Test-Cmd openspec)
+if (-not $needOpenSpec) {
+  $v = (openspec --version) -replace '[^0-9.].*',''
+  if ([int]($v.Split('.')[0]) -lt 2) { $needOpenSpec = $true; Write-Host "OpenSpec $v found; the kit needs 2.x." }
+}
+if (-not $SkipOpenSpec -and $needOpenSpec) {
+  Write-Host "Installing the OpenSpec CLI (latest) ..."
   npm install -g @fission-ai/openspec@latest
   openspec config set telemetry.enabled false
   Write-Host "OpenSpec usage stats turned off (openspec config set telemetry.enabled true to turn back on)."
