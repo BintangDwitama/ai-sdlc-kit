@@ -3,7 +3,7 @@
 # (superpowers, Karpathy guidelines, diagram-design). Optionally installs the
 # OpenSpec CLI. Run it once per machine; then run /ai-sdlc:sdlc-setup per project.
 param(
-  [string]$Repo = "OWNER/REPO",
+  [string]$Repo = "BintangDwitama/ai-sdlc-kit",
   [switch]$WithUI,        # also install taste-skill (large download)
   [switch]$SkipOpenSpec   # don't install the OpenSpec CLI
 )

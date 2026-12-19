@@ -20,19 +20,19 @@ You need [Claude Code](https://claude.com/claude-code) and [Node.js](https://nod
 **Windows (PowerShell)**
 
 ```powershell
-irm https://raw.githubusercontent.com/OWNER/REPO/main/scripts/install.ps1 -OutFile $env:TEMP\ai-sdlc-install.ps1; & $env:TEMP\ai-sdlc-install.ps1 -Repo OWNER/REPO
+irm https://raw.githubusercontent.com/BintangDwitama/ai-sdlc-kit/main/scripts/install.ps1 -OutFile $env:TEMP\ai-sdlc-install.ps1; & $env:TEMP\ai-sdlc-install.ps1
 ```
 
 **macOS / Linux**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/OWNER/REPO/main/scripts/install.sh | bash -s -- --repo OWNER/REPO
+curl -fsSL https://raw.githubusercontent.com/BintangDwitama/ai-sdlc-kit/main/scripts/install.sh | bash
 ```
 
 **Or by hand, inside Claude Code**
 
 ```
-/plugin marketplace add OWNER/REPO
+/plugin marketplace add BintangDwitama/ai-sdlc-kit
 /plugin install ai-sdlc@ai-sdlc
 ```
 

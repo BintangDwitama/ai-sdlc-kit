@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # ai-sdlc kit installer for macOS and Linux.
-# Usage: install.sh [--with-ui] [--skip-openspec] [--repo OWNER/REPO]
+# Usage: install.sh [--with-ui] [--skip-openspec] [--repo BintangDwitama/ai-sdlc-kit]
 set -euo pipefail
-REPO="OWNER/REPO"; WITH_UI=0; SKIP_OPENSPEC=0
+REPO="BintangDwitama/ai-sdlc-kit"; WITH_UI=0; SKIP_OPENSPEC=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --with-ui) WITH_UI=1 ;;

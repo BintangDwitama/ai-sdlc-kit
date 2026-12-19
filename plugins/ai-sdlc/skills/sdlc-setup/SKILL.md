@@ -44,10 +44,9 @@ or overwrites a file. Do not commit; tell the user what to commit at the end.
   add the `ai-sdlc` entry under `extraKnownMarketplaces` and the plugin keys under
   `enabledPlugins`. Keep every existing key and value; if a key already has a
   different value, keep the existing value and mention it.
-- Before writing, replace `OWNER/REPO` in the snippet with the marketplace source
-  this plugin was installed from. Find it with `claude plugin marketplace list`.
-  If it was added from a local path, skip this step and say teammates will need
-  the public repository instead.
+- The snippet points at the public marketplace `BintangDwitama/ai-sdlc-kit`. If
+  `claude plugin marketplace list` shows `ai-sdlc` was added from a different
+  repository (a fork), use that repository instead.
 - Write valid JSON and re-read the file to check it parses.
 
 ## 6. Report
